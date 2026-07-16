@@ -1,0 +1,26 @@
+[
+  {
+    "sessionId": "0cdb4cb5-cfc2-432a-b13c-49eaf765ceef",
+    "reason": "other",
+    "endedAt": "2026-07-15T08:41:23.471Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "348f89c2-1f87-47fd-b3ae-1a00cce4b36c",
+    "reason": "other",
+    "endedAt": "2026-07-15T09:17:17.237Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  },
+  {
+    "sessionId": "1309ede2-434b-4876-9a52-81b694d7a0c6",
+    "reason": "other",
+    "endedAt": "2026-07-16T00:53:19.686Z",
+    "feature": null,
+    "phase": null,
+    "progress": null
+  }
+]

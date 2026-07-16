@@ -1,0 +1,17 @@
+{
+  "$schemaVersion": 1,
+  "sessions": {
+    "0cdb4cb5-cfc2-432a-b13c-49eaf765ceef": {
+      "fp": "b4f1eeaa4e9e55cc",
+      "ts": "2026-07-15T08:41:23.016Z"
+    },
+    "348f89c2-1f87-47fd-b3ae-1a00cce4b36c": {
+      "fp": "b4f1eeaa4e9e55cc",
+      "ts": "2026-07-16T00:05:48.844Z"
+    },
+    "1309ede2-434b-4876-9a52-81b694d7a0c6": {
+      "fp": "b4f1eeaa4e9e55cc",
+      "ts": "2026-07-16T00:34:08.440Z"
+    }
+  }
+}

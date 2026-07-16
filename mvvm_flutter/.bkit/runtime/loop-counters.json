@@ -1,0 +1,96 @@
+{
+  "fileEditCounts": {
+    "/Users/meslva/Desktop/mvvm_flutter/lib/viewmodel/user_detail_viewmodel.dart": {
+      "count": 1,
+      "ts": 1784162665037
+    },
+    "/Users/meslva/Desktop/mvvm_flutter/lib/view/user_detail_view.dart": {
+      "count": 1,
+      "ts": 1784162680516
+    },
+    "/Users/meslva/.claude/projects/-Users-meslva-Desktop-mvvm-flutter/memory/user-learning-style.md": {
+      "count": 1,
+      "ts": 1784163221083
+    },
+    "/Users/meslva/.claude/projects/-Users-meslva-Desktop-mvvm-flutter/memory/MEMORY.md": {
+      "count": 1,
+      "ts": 1784163228528
+    },
+    "/Users/meslva/Desktop/mvvm_swiftui/mvvm_swiftui/Model/User.swift": {
+      "count": 1,
+      "ts": 1784163624656
+    },
+    "/Users/meslva/Desktop/mvvm_swiftui/mvvm_swiftui/Repository/UserRepository.swift": {
+      "count": 1,
+      "ts": 1784163634105
+    },
+    "/Users/meslva/Desktop/mvvm_swiftui/mvvm_swiftui/ViewModel/LoadState.swift": {
+      "count": 1,
+      "ts": 1784163641502
+    },
+    "/Users/meslva/Desktop/mvvm_swiftui/mvvm_swiftui/ViewModel/UserListViewModel.swift": {
+      "count": 1,
+      "ts": 1784163659377
+    },
+    "/Users/meslva/Desktop/mvvm_swiftui/mvvm_swiftui/ViewModel/UserDetailViewModel.swift": {
+      "count": 1,
+      "ts": 1784163666056
+    },
+    "/Users/meslva/Desktop/mvvm_swiftui/mvvm_swiftui/View/UserListView.swift": {
+      "count": 1,
+      "ts": 1784163684904
+    },
+    "/Users/meslva/Desktop/mvvm_swiftui/mvvm_swiftui/View/UserDetailView.swift": {
+      "count": 1,
+      "ts": 1784163697478
+    },
+    "/Users/meslva/Desktop/mvvm_compose/app/src/main/java/com/example/mvvm_compose/model/User.kt": {
+      "count": 1,
+      "ts": 1784167746472
+    },
+    "/Users/meslva/Desktop/mvvm_compose/app/src/main/java/com/example/mvvm_compose/repository/UserRepository.kt": {
+      "count": 1,
+      "ts": 1784167756882
+    },
+    "/Users/meslva/Desktop/mvvm_compose/app/src/main/java/com/example/mvvm_compose/viewmodel/UiState.kt": {
+      "count": 1,
+      "ts": 1784167766868
+    },
+    "/Users/meslva/Desktop/mvvm_compose/app/src/main/java/com/example/mvvm_compose/viewmodel/UserListViewModel.kt": {
+      "count": 1,
+      "ts": 1784167788253
+    },
+    "/Users/meslva/Desktop/mvvm_compose/app/src/main/java/com/example/mvvm_compose/viewmodel/UserDetailViewModel.kt": {
+      "count": 1,
+      "ts": 1784167797070
+    },
+    "/Users/meslva/Desktop/mvvm_compose/app/src/main/java/com/example/mvvm_compose/ui/UserListScreen.kt": {
+      "count": 1,
+      "ts": 1784167818236
+    },
+    "/Users/meslva/Desktop/mvvm_compose/app/src/main/java/com/example/mvvm_compose/ui/UserDetailScreen.kt": {
+      "count": 1,
+      "ts": 1784167842457
+    },
+    "/Users/meslva/Desktop/mvvm_compose/app/src/main/java/com/example/mvvm_compose/MainActivity.kt": {
+      "count": 1,
+      "ts": 1784167867226
+    },
+    "/Users/meslva/Desktop/mvvm_flutter/README.md": {
+      "count": 1,
+      "ts": 1784168191871
+    },
+    "/Users/meslva/Desktop/mvvm_swiftui/README.md": {
+      "count": 1,
+      "ts": 1784168213412
+    },
+    "/Users/meslva/Desktop/mvvm_compose/README.md": {
+      "count": 1,
+      "ts": 1784168234868
+    },
+    "/Users/meslva/Desktop/mvvm_flutter/ABOUT.md": {
+      "count": 1,
+      "ts": 1784168284570
+    }
+  }
+}
